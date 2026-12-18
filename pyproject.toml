@@ -20,6 +20,14 @@ test = [
     "backtesting>=0.6.5",
 ]
 
+[tool.uv]
+# Security floors for transitive dependencies (GitHub Dependabot).
+# pillow, tornado pulled in via backtesting -> bokeh; pin to patched versions.
+constraint-dependencies = [
+    "pillow>=13.0.0",
+    "tornado>=6.6.1",
+]
+
 [tool.pytest.ini_options]
 markers = [
     # Ties a test to the acceptance-criteria table in docs/REWRITE.md §7.
