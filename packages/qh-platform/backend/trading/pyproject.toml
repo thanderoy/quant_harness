@@ -17,7 +17,7 @@ dependencies = [
     "click-plugins==1.1.1",
     "click-repl==0.3.0",
     "colorama==0.4.6",
-    "django>=5.2.17",
+    "django>=5.2.20",
     "django-cors-headers==4.3.1",
     "django-extensions==3.2.3",
     "django-filter==24.1",
@@ -64,7 +64,7 @@ test = [
 # Security floors for transitive dependencies (GitHub Dependabot).
 # pyasn1 pulled in via telethon -> rsa; pin to patched version.
 constraint-dependencies = [
-    "pyasn1>=0.6.4",
+    "pyasn1>=0.6.5",
 ]
 
 [tool.pytest.ini_options]
